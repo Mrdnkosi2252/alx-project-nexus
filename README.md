@@ -1,7 +1,6 @@
 # ALX Project Nexus
 
-## Overview of the ProDev Backend Engineering Program
-The ProDev Back-End Programme by ALX Africa is an intensive 8-month online course designed to equip participants with advanced skills in backend development. It begins with 3 months of Professional Foundations, focusing on essential soft skills like communication, teamwork, and critical thinking. This is followed by 5 months of specialized training in backend technologies, where learners build scalable systems, manage databases, and develop robust APIs through hands-on projects. The program requires a commitment of approximately 30 hours per week and prepares graduates for roles such as Back-End Developer, API Specialist, and DevOps Engineer.
+
 
 ## Major Learnings
 
@@ -25,4 +24,5 @@ One challenge was debugging asynchronous code in Python, which often led to race
 - Always prioritize security by validating inputs and using authentication methods like JWT.
 - Embrace modular design for maintainable code.
 - Collaborate actively with frontend learners via the #ProDevProjectNexus Discord channel to align on API endpoints.
+
 - Personal takeaway: The program highlighted the importance of continuous learning and adapting to new tools, fostering a mindset for lifelong growth in tech.
